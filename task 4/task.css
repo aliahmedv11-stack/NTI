@@ -1,0 +1,106 @@
+:root {
+    --teal: #49BBBD;
+    --muted: rgba(0, 0, 0, .5);
+    --dark: #000;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+
+
+
+.container {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: blue;
+    background-image: url(./img.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    
+    
+    
+    
+}
+h1{
+    text-align: center;
+    color: white;
+    padding: 5%;
+    
+}
+
+.inner{
+    width: 100%;
+    color: black;
+    padding: 10%;
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    gap: 1px;
+
+    
+}
+.inner p{
+    color: black;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    
+}
+
+p{
+    text-align: center;
+    color: white;
+}
+
+.row {
+    width: 100%;
+    overflow: hidden;
+    
+}
+
+.w-30 {
+    width: 30%;
+}
+
+.w-50 {
+    width: 49.5%;
+}
+
+.w-25 {
+    width: 24.5%;
+}
+
+.d-inline-block {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.my-2 {
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+#marketing .card {
+    padding: 1.5%;
+    height: 25rem;
+}
+
+#marketing .card .inner {
+    height: 7rem;
+    width: 80%;
+    background-color: #eef3f4;
+    border-radius: 20px;
+}
