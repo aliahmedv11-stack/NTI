@@ -1,0 +1,534 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+}
+
+:root{
+    --blue: #5937E0;
+    --yellow: #FF9E0C;
+}
+.navbar{
+    width: 100%;
+    height: 5rem;
+    
+    
+
+}
+.container1{
+    background-color: #5937E0;
+    background-image: url(./img1.png);
+    overflow: hidden;
+    background-size: cover;
+    width: 90%;
+    height: 40rem;
+    margin: auto;
+    border-radius: 30px;
+    display: flex;
+}
+
+.container2{
+    width: 100%;
+    height: 20rem;
+    display: flex;
+}
+.container3{
+    width: 100%;
+    height: 40rem;
+    background-size: contain;
+    display: flex;
+    flex-wrap: wrap;
+}
+.container4{
+    width: 100%;
+    height: 80rem;
+   
+}
+.container5{
+     width: 90%;
+     height: 37rem;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: var(--blue);
+    background-image: url(./img3.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+
+    
+}
+.container6{
+    width: 100%;
+    height: 50rem;
+    display: flex;
+    margin-top: 10%;
+}
+.container7{
+    width: 100%;
+    height: 40rem;
+    display: flex;
+    margin-top: 10%;
+    
+}
+.c7{
+    width: 80%;
+    margin: auto;
+    height: 30rem;
+    background-color: var(--blue);
+    border-radius: 20px;
+    display: flex;
+}
+.search-box{
+    border: none;
+    background-color: white;
+    color: #FF9E0C;
+    border-radius: 10px;
+    margin-left: 7%;
+    width: 60%;
+    margin-top: 5%;
+    height: 3.5rem;
+}
+.img-c7{
+    width: 50%;
+}
+footer{
+    width: 100%;
+    height: 33rem;
+    
+    display: flex;
+}
+.CR{
+    width: 20%;
+    display: flex;
+    margin-left: 8%;
+    
+}
+.PH{
+    width: 20%;
+    display: flex;
+}
+.EM{
+    width: 20%;
+    display: flex;
+}
+.ADD{
+     width: 20%;
+    display: flex;
+
+}
+.foot{
+    width: 90%;
+    margin: auto;
+    height: 23rem;
+    
+
+}
+.foot1{
+    width: 100%;
+    height: 2rem;
+    display: flex;
+    font-size: 20px;
+    margin-left: 5%;
+}
+.foot2{
+   width: 100%;
+    height: 17rem;
+    
+    margin-top: 5%;
+    display: flex;
+
+}
+.one{
+    width: 20%;
+    margin-top: 2%;
+}
+.two{
+    margin-left: 14%;
+}
+
+.img-c7 img{
+    width: 100%;
+    margin-top: 6%;
+}
+.search-box input{
+    margin-left: 5%;
+    border: none;
+    margin-top: 5%;
+}
+.search-box button{
+    margin-left: 35%;
+    border: none;
+    border-radius: 10px;
+    width: 80px;
+    padding: 10px;
+    background-color: var(--yellow);
+    color: white;
+}
+.txt-c7{
+    width: 50%;
+
+}
+.txt-c7 h1{
+    font-size: 50px;
+    color: white;
+    margin: 7%;
+}
+.txt-c7 p{
+    color: white;
+    margin-left: 5%;
+}
+
+.phones {
+    width: 500px;
+    height: 600px;
+    position: relative;
+}
+
+.phone {
+    width: 280px;
+    position: absolute;
+}
+
+
+.phone1 {
+    top: 0;
+    right: 20px;
+    
+}
+
+
+.phone2 {
+    top: 100px;
+    left: 20px;
+    
+}
+
+.shokry2{
+    width: 50%;
+    height: 40rem;
+    display: flex;
+}
+.shokry h1{
+    
+    font-size: 50px;
+}
+.shokry p{
+    padding-top: 15%;
+    color: grey;
+}
+.pict img{
+    padding-top: 20%;
+}
+.r-side{
+    width: 50%;
+    padding: 10%;
+    height: 40rem;
+}
+.log .som{
+    margin: 10%;
+    font-size: 30px;
+}
+.icon{
+    width: 37%;
+    height: 6rem;
+    background-color: rgb(255, 158, 12);
+    margin: 7%;
+    padding: 5%;
+    padding-top: 0;
+    border-radius: 20px;
+}
+.log{
+    display: flex;
+}
+.log i{
+    
+    margin-top: 30%;
+    font-size: 50px;
+}
+.c5{
+    text-align: center;
+    padding: 10%;
+    color: white;
+}
+
+.c5 h1{
+    font-size: 50px;
+}
+.logos .log{
+    width: 20%;
+    height: 8rem;
+    background-color: white;
+    margin-left: 2%;
+    border-radius: 20px;
+}
+.logos{
+     display: flex;
+    margin: 0%;
+    width: 105%;
+    margin-left: 2%;
+}
+
+
+.word .txt{
+    margin-left: 15%;
+    width: 50%;
+    height: 10rem;
+    font-size: 50px;
+}
+.word span{
+    margin-left: 32%;
+}
+.inside{
+    width: 27%;
+    height: 25rem;
+    background-color: #FAFAFA;
+    margin: 3%;
+    
+    
+}
+.inside button{
+    margin-top: 15%;
+    margin-left: 5%;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--blue);
+    color: white;
+    width: 91%;
+    padding: 10px;
+}
+.inside .main{
+    font-size: 24px;
+    color: black;
+}
+.inside span{
+    color: grey;
+}
+.inside .an2{
+    color: grey;
+    margin-left: 70%;
+
+}
+.inside .an3{
+    margin: 6%;
+    color: black;
+    
+    
+}
+.inside .an{
+    font-size: 24px;
+    margin-left: 42%;
+    color: var(--blue);
+}
+.inside p{
+    color: grey;
+
+}
+.inside img{
+    background-size: contain;
+    width: 100%;
+
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+}
+.pick{
+    width: 72%;
+    height: 60rem;
+    /* background-color: red; */
+    margin-left: 15%;
+    margin-top: 5%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.pic{
+    width: 50%;
+}
+.first-p{
+    width: 30%;
+    height: 30rem;
+    margin-top: 5%;
+    
+}
+.first-p h4{
+    text-align: center;
+    margin-top: -25px;
+    margin-right: 62%;
+}
+.first-p p{
+   margin-top: 1%;
+    padding: 1%;
+    color: grey;
+}
+.text1 .num{
+    width: 6%;
+    background-color: var(--blue);
+    padding: 4px;
+    border-radius: 51px;
+    height: 2rem;
+    text-align: center;
+    color: white;
+
+}
+.sec-para{
+    width: 30%;
+    height: 30rem;
+     background-color: #FF9E0C;
+     margin-top: 5%;
+}
+.pic img{
+    width: 60%;
+    height: 30rem;
+    margin-top: 10%;
+    margin-left:30% ;
+    border-radius: 20px;
+}
+.first{
+    width: 40%;
+    height: 20rem;
+    
+}
+.first i{
+    font-size: 60px;
+    margin-left: 40%;
+    margin-top: 15%;
+}
+.first h2{
+    text-align: center;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+.first p{
+    text-align: center;
+}
+.right{
+    width: 35%;
+    background-color: white;
+    height: 33rem;
+    margin-right: 7%;
+    margin-top: 4%;
+    border-radius: 20px;
+}
+.right h2{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 10%;
+}
+.input-box{
+    margin: 2%;
+    margin-left: 18%;
+    width: 115%;
+    margin-top: 4%;
+    
+    
+}
+.input-box select{
+    border: none;
+    background-color: rgb(240, 237, 237);
+    border-radius: 10px;
+    width: 50%;
+    padding: 10px;
+
+}
+.input-box input{
+    border: none;
+    background-color: rgb(240, 237, 237);
+    border-radius: 10px;
+    width: 50%;
+    padding: 10px;
+
+}
+.right button{
+    padding: 8px;
+    width: 58%;
+    border-radius: 10px;
+    background-color: var(--yellow);
+    color: white;
+    border: none;
+    margin-top: 5%;
+    margin-left: 18%;
+    
+
+}
+.left{
+    width: 65%;
+}
+.left h1{
+  font-size: 57px;
+    width: 52%;
+    margin: 9%;
+    margin-top: 11%;
+    color: white;
+    height: 15rem;
+}
+.left p{
+    font-size: 15px;
+    width: 50%;
+    margin-left: 9%;
+    margin-top: -6%;
+    color: white;
+}
+.btn-left{
+    margin-left: 5%;
+    margin-top: 2%;
+    border-radius: 10px;
+    
+}
+.left button{
+    padding: 8px;
+    width: 16%;
+    border-radius: 10px;
+    background-color: var(--yellow);
+    color: white;
+    border: none;
+    margin-top: 5%;
+    margin-left: 9%;
+}
+.f{
+    display: flex;
+    margin-left: 13%;
+    padding-top: 30px;
+    
+    
+}
+.ph{
+    margin-left: 77%;
+    margin-top: -2%;
+    background-color: var(--blue);
+    color: white;
+    border-radius: 20px;
+    width: 2%;
+    padding: 5px;
+    
+    
+
+}
+.number{
+    margin-left: 80%;
+    margin-top: -2%;
+    width: 10%;
+
+}
+.list{
+    text-align: center;
+    margin-left: 31%;
+    margin-top: -2%;
+}
+
+.f p{
+    margin-left: 1%;
+    padding-top: 5px;
+}
+.f i{
+    font-size: xx-large;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    width: 50%;
+
+    
+}
